@@ -1,0 +1,11 @@
+from,to,why
+/applications-1/,/applications/,Duplicate of Applications
+/distribution/israel/,/distribution/,Folded into the single Distribution page
+/distribution/australiasia/,/distribution/,Folded into the single Distribution page
+/distribution/eurasia/,/distribution/,Folded into the single Distribution page
+/distribution/rest-of-world/,/distribution/,Folded into the single Distribution page
+/distribution/asia/,/distribution/,Folded into the single Distribution page
+/distribution/north-south-america/,/distribution/,Folded into the single Distribution page
+/distribution/europe/,/distribution/,Folded into the single Distribution page
+/applications-1/glass-processing/,/applications/glass-processing/,"Suggested cleaner URL; page is built, menu links to it"
+/privacy-policy-2/,/privacy-policy/,Suggested cleaner URL; page is built

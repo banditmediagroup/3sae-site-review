@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3SAE Technologies</title>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
+:root{
+--red-500:#ec2625;
+--ink-900:#111111;
+--carbon-900:#101417;
+--graphite-700:#2a2f33;
+--paper-50:#fcfcfc;
+--white:#ffffff;
+--grey-800:#3c4041;
+--grey-700:#55595a;
+--grey-500:#8b9092;
+--grey-450:#9aa0a3;
+--grey-300:#c8ccce;
+--grey-200:#dcdedf;
+--grey-150:#e6e7e8;
+--grey-100:#f2f2f2;
+--grey-50:#f6f6f6;
+
+--surface-page:var(--paper-50);
+--surface-raised:var(--white);
+--surface-hover:var(--grey-100);
+--surface-menu-hover:var(--grey-50);
+--surface-inverse:var(--carbon-900);
+--surface-inverse-raised:var(--graphite-700);
+--surface-nav:rgba(255,255,255,0.94);
+--surface-nav-dark:rgba(16,20,23,0.94);
+--text-strong:var(--ink-900);
+--text-body:var(--grey-800);
+--text-muted:var(--grey-700);
+--text-faint:var(--grey-500);
+--text-accent:var(--red-500);
+--text-on-inverse:var(--paper-50);
+--text-on-inverse-link:var(--grey-300);
+--text-on-inverse-muted:var(--grey-450);
+--text-on-accent:var(--white);
+--rule:var(--grey-200);
+--rule-strong:var(--ink-900);
+--rule-nav:var(--grey-150);
+--rule-inverse:var(--graphite-700);
+--action-primary:var(--red-500);
+--action-primary-hover:var(--ink-900);
+--action-dark:var(--ink-900);
+--action-dark-hover:var(--red-500);
+--selection-bg:var(--red-500);
+--selection-fg:var(--white);
+}
+
+:root{
+--font-sans:'Helvetica Neue',Helvetica,Arial,sans-serif;
+--font-mono:'IBM Plex Mono',monospace;
+--weight-regular:400;--weight-medium:500;--weight-bold:700;
+
+--type-wordmark-size:152px;--type-wordmark-lh:0.86;--type-wordmark-ls:-0.055em;
+--type-closer-size:86px;--type-closer-lh:0.92;--type-closer-ls:-0.045em;
+--type-h2-xl-size:68px;--type-h2-xl-lh:0.94;--type-h2-xl-ls:-0.04em;
+--type-h2-lg-size:62px;--type-h2-lg-lh:0.94;--type-h2-lg-ls:-0.04em;
+--type-metric-size:56px;--type-metric-lh:1;--type-metric-ls:-0.04em;
+--type-hero-title-size:54px;--type-hero-title-lh:1.02;--type-hero-title-ls:-0.042em;
+--type-h2-md-size:52px;--type-h2-md-lh:0.94;--type-h2-md-ls:-0.04em;
+--type-h2-size:46px;--type-h2-ls:-0.035em;
+--type-badge-size:42px;--type-badge-ls:-0.03em;
+--type-cta-size:30px;--type-cta-ls:-0.03em;
+--type-tagline-size:28px;--type-tagline-lh:1.16;--type-tagline-ls:-0.028em;
+--type-lead-sans-size:26px;--type-lead-sans-lh:1.25;--type-lead-sans-ls:-0.02em;
+--type-h3-lg-size:22px;--type-h3-ls:-0.02em;
+--type-faq-size:21px;--type-faq-lh:1.35;
+--type-h3-size:20px;
+--type-card-title-size:19px;--type-card-title-lh:1.3;
+--type-feature-size:17px;--type-feature-lh:1.45;--type-feature-ls:-0.01em;
+
+--type-mono-lead-size:15px;--type-mono-lead-lh:1.75;
+--type-mono-list-size:14px;--type-mono-list-lh:1.65;
+--type-mono-body-size:13px;--type-mono-body-lh:1.8;
+--type-mono-nav-size:12px;--type-mono-nav-ls:0.04em;
+--type-mono-small-size:11px;--type-mono-small-lh:1.85;--type-mono-small-ls:0.08em;
+--type-mono-caption-size:10px;--type-mono-caption-ls:0.12em;
+--type-mono-eyebrow-size:9px;--type-mono-eyebrow-ls:0.22em;
+--type-mono-index-size:10px;--type-mono-index-ls:0.2em;
+--type-button-size:10px;--type-button-ls:0.2em;
+--type-button-lg-size:11px;--type-button-lg-ls:0.16em;
+--type-label-ls:0.1em;
+}
+
+:root{
+--container-max:1280px;
+--gutter:40px;
+--section-pad:110px;
+--section-pad-first:90px;
+--grid-gap-lg:80px;
+--grid-gap:60px;
+--sidebar-col:340px;
+--nav-height:62px;
+--space-1:6px;--space-2:8px;--space-3:10px;--space-4:12px;--space-5:14px;--space-6:18px;--space-7:22px;--space-8:26px;--space-9:30px;--space-10:34px;--space-11:40px;--space-12:46px;
+--pad-cell:30px 26px 40px;
+--pad-metric:34px 26px 40px;
+--pad-card:28px 22px 34px;
+--pad-panel:28px;
+--pad-row:20px 0;
+--pad-row-tight:12px 0;
+--pad-btn-sm:9px 16px;
+--pad-btn:13px 22px;
+--pad-btn-lg:14px 20px;
+--radius-none:0;
+--radius-round:50%;
+--border-hair:1px;
+--border-accent:2px;
+--shadow-menu:0 18px 40px rgba(17,17,17,0.10);
+--blur-nav:blur(8px); }
+
+:root{
+--ease-out-expo:cubic-bezier(.22,1,.36,1); --dur-fast:180ms; --dur-base:200ms; --dur-med:220ms; --dur-cell:240ms; --dur-nav:300ms; --dur-reveal:700ms; --dur-countup:1500ms; --reveal-distance:18px; --reveal-stagger:60ms; --parallax-k:0.035; }
+
+body{margin:0;background:var(--surface-page);color:var(--text-strong);font-family:var(--font-sans);-webkit-font-smoothing:antialiased}
+a{color:var(--text-strong);text-decoration:none}
+a:hover{color:var(--text-accent)}
+::selection{background:var(--selection-bg);color:var(--selection-fg)}
+
+.s3-btn{display:inline-flex;align-items:center;gap:10px;font-family:var(--font-mono);text-transform:uppercase;white-space:nowrap;cursor:pointer;border:1px solid transparent;transition:background var(--dur-med),color var(--dur-med),border-color var(--dur-nav)}
+.s3-btn--primary{background:var(--red-500);color:var(--white);border-color:var(--red-500)}
+.s3-btn--primary:hover{background:var(--ink-900);border-color:var(--ink-900);color:var(--white)}
+.s3-btn--dark{background:var(--ink-900);color:var(--paper-50);border-color:var(--ink-900)}
+.s3-btn--dark:hover{background:var(--red-500);border-color:var(--red-500);color:var(--paper-50)}
+.s3-btn--outline{background:transparent;color:var(--ink-900);border-color:var(--ink-900)}
+.s3-btn--outline:hover{background:var(--ink-900);color:var(--paper-50)}
+.s3-btn--outline-inverse{background:transparent;color:var(--white);border-color:var(--white)}
+.s3-btn--outline-inverse:hover{background:var(--white);color:var(--ink-900)}
+.s3-btn--primary-inverse{background:var(--red-500);color:var(--white);border-color:var(--red-500)}
+.s3-btn--primary-inverse:hover{background:var(--paper-50);border-color:var(--paper-50);color:var(--ink-900)}
+.s3-btn[aria-disabled="true"]{opacity:.4;pointer-events:none}
+
+.s3-link-inline{border-bottom:1px solid var(--red-500)}
+.s3-cell{transition:background var(--dur-cell)}
+.s3-cell:hover{background:var(--surface-hover)}
+.s3-menu-link{transition:color var(--dur-fast),background var(--dur-fast)}
+.s3-menu-link:hover{color:var(--red-500);background:var(--surface-menu-hover)}
+.s3-foot-link{color:var(--text-on-inverse-link);transition:color var(--dur-fast)}
+.s3-foot-link:hover{color:var(--red-500)}
+.s3-social{transition:background var(--dur-fast)}
+.s3-social:hover{background:var(--red-500);color:var(--white)}
+
+
+
+body{margin:0;background:#fcfcfc}
+a{color:#111111;text-decoration:none}
+a:hover{color:#ec2625}
+::selection{background:#ec2625;color:#fff}
+input,textarea{font:inherit;color:inherit}
+input:focus,textarea:focus{outline:none;border-color:#111111 !important}
+
+.ih1:hover{color:#ffffff !important}
+.ih2:hover{background:#111111 !important;color:#fff !important}
+.ih3:hover{background:#111111 !important;color:#fcfcfc !important}
+.ih4:hover{background:#f2f2f2 !important}
+.ih5:hover{background:#111111 !important;color:#fff !important}
+.ih6:hover{background:#f2f2f2 !important}
+.ih7:hover{background:#111111 !important;color:#fff !important}
+.ih8:hover{background:#f2f2f2 !important}
+.ih9:hover{background:#111111 !important;color:#fff !important}
+.ih10:hover{background:#fcfcfc !important;color:#111111 !important}
+.ih11:hover{background:#f2f2f2 !important}
+.ih12:hover{background:#111111 !important}
+.ih13:hover{background:#111111 !important;color:#fcfcfc !important}
+.ih14:hover{background:#f2f2f2 !important}
+.ih15:hover{background:#111111 !important}
+.ih16:hover{background:#fcfcfc !important;color:#111111 !important}
+/* ==shared:start== header, footer + responsive rules shared by every page */
+/* ---- desktop dropdowns ---- */
+.nv-item{position:relative}
+.nv-top{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;cursor:pointer;font-family:var(--font-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;transition:color 200ms}
+.nv-top:hover{color:var(--text-accent) !important}
+.nv-caret{font-size:9px;transition:transform 200ms}
+.nv-drop{display:none;position:absolute;top:100%;left:-18px;padding-top:6px;z-index:40}
+.nv-item:hover .nv-drop,.nv-item:focus-within .nv-drop{display:block}
+.nv-item:hover .nv-caret,.nv-item:focus-within .nv-caret{transform:rotate(180deg)}
+.nv-item.nv-right .nv-drop{left:auto;right:-18px}
+.nv-panel{min-width:260px;background:var(--surface-raised);border:1px solid var(--rule-nav);border-top:2px solid var(--red-500);box-shadow:var(--shadow-menu);padding:10px 0}
+.nv-l1,.nv-l2{display:block;font-family:var(--font-mono);text-decoration:none;white-space:nowrap;transition:color 180ms,background 180ms}
+.nv-l1{padding:9px 22px;font-size:12px;letter-spacing:.03em;color:var(--text-strong)}
+.nv-l2{padding:7px 22px 7px 38px;font-size:11px;color:var(--text-muted)}
+.nv-l1:hover,.nv-l2:hover,.nv-l1:focus-visible,.nv-l2:focus-visible{color:var(--text-accent);background:var(--surface-menu-hover)}
+/* ---- mobile accordion ---- */
+.mn-sec>summary{list-style:none;cursor:pointer}
+.mn-sec>summary::-webkit-details-marker{display:none}
+.mn-sec[open] .mn-plus{transform:rotate(45deg)}
+.mn-plus{transition:transform 200ms;display:inline-block}
+.s3-social{background:var(--graphite-700)}
+.s3-social:focus-visible{background:var(--red-500)}
+/* ---- mobile + tablet ---- */
+.hdr-mobile{display:none}
+.hdr-mobile>summary{list-style:none}
+.hdr-mobile>summary::-webkit-details-marker{display:none}
+.hdr-mobile[open] .hdr-burger-open{display:none}
+.hdr-mobile:not([open]) .hdr-burger-close{display:none}
+@media (max-width: 1180px){.hdr-desktop{display:none !important}.hdr-mobile{display:block}}
+@media (max-width: 640px){
+.spec{grid-template-columns:1fr !important;gap:4px !important}
+.s3-btn{white-space:normal !important;height:auto !important;min-height:52px;padding-top:14px !important;padding-bottom:14px !important;line-height:1.5}
+.app-dom{display:none !important}
+.rv-img{height:240px !important}
+section>div[style*="padding: 120px 40px;"]{padding:72px 24px !important}
+section>div[style*="padding: 120px 40px 0"]{padding:72px 24px 0 !important}
+section>div[style*="padding: 96px 40px 88px"]{padding:56px 24px !important}
+section>div[style*="padding: 112px 40px"]{padding:72px 24px !important}
+section>div[style*="padding: 56px 40px"]{padding:40px 24px !important}
+section[style*="margin-top: 150px"]{margin-top:72px !important}
+div[style*="margin-top: 88px"]{margin-top:56px !important}
+header>div{padding-left:24px !important;padding-right:24px !important}
+footer>div{padding-left:24px !important;padding-right:24px !important}
+}
+/* ---- phone: readable type, 44px tap targets, no zoom-on-focus (WCAG 2.2 / web.dev guidance) ---- */
+@media (max-width: 1024px){
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+img,canvas,svg,video{max-width:100%}
+[style*="font-size: 9px"],[style*="font-size:9px"],[style*="font-size: 10px"],[style*="font-size:10px"],[style*="font-size: 11px"],[style*="font-size:11px"]{font-size:12px !important;letter-spacing:.08em !important}
+span[style*="font-size: 12px"],div[style*="font-size: 12px"],a[style*="font-size: 12px"],td[style*="font-size: 12px"],th[style*="font-size: 12px"],li[style*="font-size: 12px"],button[style*="font-size: 12px"],label[style*="font-size: 12px"],span[style*="font-size:12px"],div[style*="font-size:12px"],a[style*="font-size:12px"],td[style*="font-size:12px"],th[style*="font-size:12px"],li[style*="font-size:12px"],button[style*="font-size:12px"],label[style*="font-size:12px"],span[style*="font-size: 13px"],div[style*="font-size: 13px"],a[style*="font-size: 13px"],td[style*="font-size: 13px"],th[style*="font-size: 13px"],li[style*="font-size: 13px"],button[style*="font-size: 13px"],label[style*="font-size: 13px"],span[style*="font-size:13px"],div[style*="font-size:13px"],a[style*="font-size:13px"],td[style*="font-size:13px"],th[style*="font-size:13px"],li[style*="font-size:13px"],button[style*="font-size:13px"],label[style*="font-size:13px"]{font-size:14px !important}
+p[style*="font-size: 11px"],p[style*="font-size:11px"],p[style*="font-size: 12px"],p[style*="font-size:12px"]{font-size:13px !important;letter-spacing:.02em !important;text-transform:none !important}
+p[style*="font-size: 13px"],p[style*="font-size:13px"],p[style*="font-size: 14px"],p[style*="font-size:14px"],p[style*="font-size: 15px"],p[style*="font-size:15px"]{font-size:16px !important;line-height:1.75 !important}
+.s3-btn{font-size:12px !important;letter-spacing:.14em !important;min-height:48px}
+.s3-foot-link{display:flex !important;align-items:center;min-height:44px;font-size:14px !important;letter-spacing:.02em !important}
+footer div[style*="gap: 10px"]{gap:0 !important}
+footer span[style*="gap: 20px"]{gap:0 20px !important}
+header a[aria-label]{display:flex !important;align-items:center;min-height:44px}
+nav[aria-label="Breadcrumb"]{gap:0 10px !important}
+nav[aria-label="Breadcrumb"] a,nav[aria-label="Breadcrumb"] span{display:inline-flex;align-items:center;min-height:44px}
+button{min-height:44px}
+.spec>a,.om-link,a.gl-link:not(p a){display:inline-flex !important;align-items:center;min-height:44px}
+div[style*="gap: 14px 28px"]{gap:0 24px !important}
+input:not([type=checkbox]):not([type=radio]):not([type=range]),select,textarea{font-size:16px !important;min-height:48px}
+input[type=range]{min-height:44px}
+label:has(input[type=checkbox]),label:has(input[type=radio]){display:inline-flex;align-items:center;min-height:44px}
+.pp h1{font-size:clamp(44px,min(16vw,15vh),152px) !important}
+.pp a[style*="uppercase"]{display:inline-flex !important;align-items:center;min-height:44px}
+.pp a[style*="border-bottom: 1px solid"]{padding-top:10px;padding-bottom:10px}
+nav[aria-label="Breadcrumb"] a{min-width:44px}
+.pp a[style*="uppercase"]{min-height:46px;min-width:44px}
+.pp button{min-height:46px !important;min-width:44px !important}
+.pp a[style*="padding"]:not(p a):not([style*="display: block"]):not([style*="display:block"]):not([data-hoverable]){display:inline-flex !important;align-items:center;min-height:46px;box-sizing:border-box}
+a[href^="tel:"]:not(p a):not(.s3-btn),a[href^="mailto:"]:not(p a):not(.s3-btn){display:inline-flex !important;align-items:center;min-height:44px}
+.pp div[style*="1fr auto"]>span:last-child{max-width:46vw;text-align:right;overflow-wrap:anywhere}
+.pp div[style*="1.3fr 1fr 1fr 1.3fr"][style][style][style][style]{grid-template-columns:1.3fr 1fr 1fr 1.3fr !important;min-width:560px;gap:12px !important}
+.pp div:has(>div[style*="1.3fr 1fr 1fr 1.3fr"]){overflow-x:auto;-webkit-overflow-scrolling:touch}
+h1,h2,h3{overflow-wrap:anywhere;hyphens:manual}
+table{font-size:14px}
+}
+@media (max-width: 900px){.pp{--gutter:0px}.pp div[style*="margin:0 -40px 0 0"]{margin:0 -24px !important}}
+@media (max-width: 640px){.pp div[style*="position:fixed"]{padding:8px 16px calc(8px + env(safe-area-inset-bottom)) !important}.pp div[style*="position:fixed"]>div{gap:12px !important}.pp div[style*="position:fixed"] span{font-size:15px !important;line-height:1.2}.gl-link{max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:break-word}div[style*="grid-template-columns: 120px minmax(0, 1fr)"]{grid-template-columns:84px minmax(0,1fr) !important;gap:12px !important}footer div[style*="padding: 22px 40px"]{padding:16px 0 !important}}
+@media (max-width: 374px){h1{font-size:clamp(28px,10.4vw,38px) !important;line-height:1.02 !important}h2{font-size:clamp(22px,8vw,29px) !important}.pp h1{font-size:44px !important}}
+@media (min-width: 901px) and (max-width: 1024px){.pp h2{font-size:clamp(30px,4.6vw,62px) !important}}
+/* touch devices: never rely on hover to reveal content */
+@media (hover: none){.nv-drop{display:none !important}.mk-tile:hover .mk-media-inner{transform:none}}
+/* ==shared:end== */
+/* ---- PentaPod page: tablet + phone ---- */
+@media (max-width: 900px){
+.pp div[style*="grid-template-columns"]:not([style*="1fr auto"]):not([style*="26px 1fr"]):not([style*="16px 1fr"]){grid-template-columns:1fr !important}
+.pp div[style*="gap: 80px"],.pp div[style*="gap: 70px"],.pp div[style*="gap: 60px"]{gap:40px !important}
+.pp-hero-img{position:relative !important;left:auto !important;right:auto !important;margin:0 -24px}
+.pp-sticky{position:static !important}
+.pp section{padding-left:24px !important;padding-right:24px !important}
+.pp section[style*="padding: 110px"]{padding-top:72px !important}
+.pp h2{font-size:clamp(34px,8.6vw,62px) !important}
+.pp-h1{font-size:clamp(76px,22vw,152px) !important}
+}
+@media (max-width: 560px){
+.pp div[style*="grid-template-columns: 220px"],.pp div[style*="grid-template-columns: 150px"]{grid-template-columns:1fr !important;gap:6px !important}
+.pp [data-countup]{font-size:44px !important}
+}
+
+</style>
+</head>
+<body>
+<div class="pp" style="background:#fcfcfc;color:#111111;font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;padding-bottom:0;">
+
+  <div data-if="barOpen">
+    <div data-screen-label="Anniversary bar" style="background:#101417;color:#fcfcfc;padding:10px 40px;">
+      <div style="max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.6;letter-spacing:0.02em;">
+        <div style="display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;">
+          <span style="color:#ec2625;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;white-space:nowrap;">25 Years</span>
+          <span style="color:#c8ccce;text-wrap:pretty;">25 years of building the world's most advanced glass processing equipment. Thank you to every customer, partner, and employee.</span>
+        </div>
+        <button class="ih1" data-action="fn:closeBar" aria-label="Dismiss" style="flex-shrink:0;background:none;border:0;color:#9aa0a3;font-size:18px;line-height:1;cursor:pointer;padding:4px;">×</button>
+      </div>
+    </div>
+  </div>
+
+  
+
+<header style="position: relative; z-index: 30; background: var(--surface-nav); border-bottom: 1px solid var(--rule-nav); font-family: var(--font-sans); color: var(--text-strong);">
+  <div style="max-width: 1360px; margin: 0 auto; padding: 14px 40px; box-sizing: border-box; display: flex; flex-wrap: nowrap; align-items: center; justify-content: space-between; gap: 14px 28px; min-height: 76px;">
+    <a href="markets.html" aria-label="3SAE Technologies home" style="display: block; line-height: 0; flex-shrink: 0;">
+      <img src="assets/77fe9b467933.png" alt="3SAE Technologies" style="height: 40px; width: auto; display: block;">
+    </a>
+    <nav aria-label="Main" class="hdr-desktop" style="display: flex; align-items: center; gap: 4px 24px;">
+      
+        <div class="nv-item">
+          <div data-if="n.hasHref" hidden>
+            <a href="" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Products<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref">
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Products<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="multi-axis-positioners.html" target="_self" class="nv-l1">Microrobotic Platforms</a>
+                  
+                    <a href="https://3sae.com/octapod/" target="_blank" class="nv-l2">3SAE OctaPod™ Photonic Alignment Microrobot</a>
+                  
+                    <a href="3sae-pentapod-multi-axis-positioner.html" target="_self" class="nv-l2">3SAE PentaPod® Multi-Axis Positioner</a>
+                  
+                
+                  <a href="https://3sae.com/specialty-fusion-splicers/" target="_blank" class="nv-l1">Fusion Splicers</a>
+                  
+                
+                  <a href="glass-processing.html" target="_self" class="nv-l1">Glass Processing</a>
+                  
+                
+                  <a href="fiber-preparation.html" target="_self" class="nv-l1">Fiber Preparation</a>
+                  
+                    <a href="fiber-preparation_strippers.html" target="_self" class="nv-l2">Fiber Strippers</a>
+                  
+                    <a href="fiber-preparation_cleaners.html" target="_self" class="nv-l2">Fiber Cleaners</a>
+                  
+                    <a href="fiber-preparation_cleavers.html" target="_self" class="nv-l2">Fiber Cleavers</a>
+                  
+                
+                  <a href="test-equipment.html" target="_self" class="nv-l1">Test Equipment</a>
+                  
+                    <a href="interferometers.html" target="_self" class="nv-l2">Interferometers</a>
+                  
+                    <a href="proof-testers.html" target="_self" class="nv-l2">Proof Testers</a>
+                  
+                
+                  <a href="recoaters.html" target="_self" class="nv-l1">Recoaters</a>
+                  
+                
+                  <a href="accessories.html" target="_self" class="nv-l1">Accessories</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item">
+          <div data-if="n.hasHref">
+            <a href="applications.html" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Applications<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref" hidden>
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Applications<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="fiber-optic-stripping.html" target="_self" class="nv-l1">Fiber Optic Stripping</a>
+                  
+                
+                  <a href="fiber-optic-cleaning.html" target="_self" class="nv-l1">Fiber Optic Cleaning</a>
+                  
+                
+                  <a href="fiber-optic-cleaving.html" target="_self" class="nv-l1">Fiber Optic Cleaving</a>
+                  
+                
+                  <a href="fiber-splicing.html" target="_self" class="nv-l1">Fiber Splicing</a>
+                  
+                
+                  <a href="applications-1_glass-processing.html" target="_self" class="nv-l1">Glass Processing</a>
+                  
+                
+                  <a href="fiber-optic-recoating.html" target="_self" class="nv-l1">Fiber Optic Recoating</a>
+                  
+                
+                  <a href="fiber-optic-testing.html" target="_self" class="nv-l1">Fiber Optic Testing</a>
+                  
+                
+                  <a href="micropositioning.html" target="_self" class="nv-l1">Micropositioning</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item">
+          <div data-if="n.hasHref">
+            <a href="markets.html" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Markets<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref" hidden>
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Markets<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="markets_medical.html" target="_self" class="nv-l1">Medical</a>
+                  
+                
+                  <a href="markets_aerospace-military-defense.html" target="_self" class="nv-l1">Aerospace, Military &amp; Defense</a>
+                  
+                
+                  <a href="fiber-optic-lasers.html" target="_self" class="nv-l1">Fiber Optic Lasers</a>
+                  
+                
+                  <a href="markets_manufacturing.html" target="_self" class="nv-l1">Manufacturing</a>
+                  
+                
+                  <a href="markets_oil-gas.html" target="_self" class="nv-l1">Oil &amp; Gas</a>
+                  
+                
+                  <a href="markets_telecom.html" target="_self" class="nv-l1">Telecom</a>
+                  
+                
+                  <a href="markets_sensors.html" target="_self" class="nv-l1">Sensors</a>
+                  
+                
+                  <a href="markets_academia.html" target="_self" class="nv-l1">Academia</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item">
+          <div data-if="n.hasHref">
+            <a href="distribution.html" target="_self" class="nv-top" aria-haspopup="false" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Distribution<span class="nv-caret" aria-hidden="true"></span></a>
+          </div>
+          <div data-if="n.noHref" hidden>
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Distribution<span class="nv-caret" aria-hidden="true"></span></button>
+          </div>
+          <div data-if="n.hasKids" hidden>
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item">
+          <div data-if="n.hasHref" hidden>
+            <a href="" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Services<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref">
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Services<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="fiber-bank.html" target="_self" class="nv-l1">FiberBank</a>
+                  
+                
+                  <a href="splicing-services.html" target="_self" class="nv-l1">Specialty Splicing Services</a>
+                  
+                
+                  <a href="training-courses.html" target="_self" class="nv-l1">Training Courses</a>
+                  
+                
+                  <a href="engineering-services.html" target="_self" class="nv-l1">Engineering Services</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item nv-right">
+          <div data-if="n.hasHref" hidden>
+            <a href="" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Support<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref">
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">Support<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="tech-support.html" target="_self" class="nv-l1">Technical Support</a>
+                  
+                
+                  <a href="equipment-repair.html" target="_self" class="nv-l1">Equipment Repair</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+        <div class="nv-item nv-right">
+          <div data-if="n.hasHref">
+            <a href="about-us.html" target="_self" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">About<span class="nv-caret" aria-hidden="true">▾</span></a>
+          </div>
+          <div data-if="n.noHref" hidden>
+            <button type="button" class="nv-top" aria-haspopup="true" style="color: var(--text-strong); border-bottom: 2px solid transparent;">About<span class="nv-caret" aria-hidden="true">▾</span></button>
+          </div>
+          <div data-if="n.hasKids">
+            <div class="nv-drop">
+              <div class="nv-panel">
+                
+                  <a href="company-profile.html" target="_self" class="nv-l1">Company Profile</a>
+                  
+                
+                  <a href="core-technologies.html" target="_self" class="nv-l1">Core Technologies</a>
+                  
+                
+                  <a href="careers.html" target="_self" class="nv-l1">Careers</a>
+                  
+                
+                  <a href="partners.html" target="_self" class="nv-l1">Partners</a>
+                  
+                
+                  <a href="https://3sae.com/news-and-blogs/" target="_blank" class="nv-l1">News and Blogs</a>
+                  
+                
+              </div>
+            </div>
+          </div>
+        </div>
+      
+    </nav>
+    <div class="hdr-desktop" style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
+      <a href="https://3sae.com/?s=" target="_blank" aria-label="Search" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: var(--text-strong);"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></a>
+      <a href="request-a-quote.html" class="s3-btn s3-btn--outline" style="padding: 13px 18px; font-size: 11px; letter-spacing: .16em; text-decoration: none;">Request A Quote</a>
+      <a href="contact-us.html" class="s3-btn s3-btn--primary" style="padding: 13px 18px; font-size: 11px; letter-spacing: .16em; text-decoration: none;">Contact Us</a>
+    </div>
+    <details class="hdr-mobile">
+      <summary aria-label="Menu" style="width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--rule-strong); cursor: pointer; color: var(--text-strong);">
+        <svg class="hdr-burger-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg>
+        <svg class="hdr-burger-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </summary>
+      <div style="position: absolute; left: 0; right: 0; top: 100%; max-height: calc(100vh - 77px); overflow-y: auto; background: var(--surface-raised); border-bottom: 1px solid var(--rule-strong); box-shadow: var(--shadow-menu); padding: 8px 24px 24px; box-sizing: border-box;">
+        <nav aria-label="Mobile" style="display: flex; flex-direction: column;">
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Products<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref" hidden>
+                      <a href="" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Products →</a>
+                    </div>
+                    
+                      <a href="multi-axis-positioners.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Microrobotic Platforms</a>
+                      
+                        <a href="https://3sae.com/octapod/" target="_blank" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">3SAE OctaPod™ Photonic Alignment Microrobot</a>
+                      
+                        <a href="3sae-pentapod-multi-axis-positioner.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">3SAE PentaPod® Multi-Axis Positioner</a>
+                      
+                    
+                      <a href="https://3sae.com/specialty-fusion-splicers/" target="_blank" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fusion Splicers</a>
+                      
+                    
+                      <a href="glass-processing.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Glass Processing</a>
+                      
+                    
+                      <a href="fiber-preparation.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Preparation</a>
+                      
+                        <a href="fiber-preparation_strippers.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">Fiber Strippers</a>
+                      
+                        <a href="fiber-preparation_cleaners.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">Fiber Cleaners</a>
+                      
+                        <a href="fiber-preparation_cleavers.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">Fiber Cleavers</a>
+                      
+                    
+                      <a href="test-equipment.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Test Equipment</a>
+                      
+                        <a href="interferometers.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">Interferometers</a>
+                      
+                        <a href="proof-testers.html" target="_self" style="display: flex; align-items: center; min-height: 40px; padding-left: 30px; font-family: var(--font-mono); font-size: 11px; color: var(--text-muted); text-decoration: none;">Proof Testers</a>
+                      
+                    
+                      <a href="recoaters.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Recoaters</a>
+                      
+                    
+                      <a href="accessories.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Accessories</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Products</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Applications<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref">
+                      <a href="applications.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Applications →</a>
+                    </div>
+                    
+                      <a href="fiber-optic-stripping.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Stripping</a>
+                      
+                    
+                      <a href="fiber-optic-cleaning.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Cleaning</a>
+                      
+                    
+                      <a href="fiber-optic-cleaving.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Cleaving</a>
+                      
+                    
+                      <a href="fiber-splicing.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Splicing</a>
+                      
+                    
+                      <a href="applications-1_glass-processing.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Glass Processing</a>
+                      
+                    
+                      <a href="fiber-optic-recoating.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Recoating</a>
+                      
+                    
+                      <a href="fiber-optic-testing.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Testing</a>
+                      
+                    
+                      <a href="micropositioning.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Micropositioning</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="applications.html" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Applications</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Markets<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref">
+                      <a href="markets.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Markets →</a>
+                    </div>
+                    
+                      <a href="markets_medical.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Medical</a>
+                      
+                    
+                      <a href="markets_aerospace-military-defense.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Aerospace, Military &amp; Defense</a>
+                      
+                    
+                      <a href="fiber-optic-lasers.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Fiber Optic Lasers</a>
+                      
+                    
+                      <a href="markets_manufacturing.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Manufacturing</a>
+                      
+                    
+                      <a href="markets_oil-gas.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Oil &amp; Gas</a>
+                      
+                    
+                      <a href="markets_telecom.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Telecom</a>
+                      
+                    
+                      <a href="markets_sensors.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Sensors</a>
+                      
+                    
+                      <a href="markets_academia.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Academia</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="markets.html" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Markets</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids" hidden>
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Distribution<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref">
+                      <a href="distribution.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Distribution →</a>
+                    </div>
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids">
+                <a href="distribution.html" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Distribution</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Services<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref" hidden>
+                      <a href="" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Services →</a>
+                    </div>
+                    
+                      <a href="fiber-bank.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">FiberBank</a>
+                      
+                    
+                      <a href="splicing-services.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Specialty Splicing Services</a>
+                      
+                    
+                      <a href="training-courses.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Training Courses</a>
+                      
+                    
+                      <a href="engineering-services.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Engineering Services</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Services</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">Support<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref" hidden>
+                      <a href="" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All Support →</a>
+                    </div>
+                    
+                      <a href="tech-support.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Technical Support</a>
+                      
+                    
+                      <a href="equipment-repair.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Equipment Repair</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">Support</a>
+              </div>
+            </div>
+          
+            <div style="border-bottom: 1px solid var(--rule);">
+              <div data-if="n.hasKids">
+                <details class="mn-sec">
+                  <summary style="display: flex; align-items: center; justify-content: space-between; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong);">About<span class="mn-plus" aria-hidden="true" style="font-size: 18px; color: var(--text-strong);">+</span></summary>
+                  <div style="padding: 0 0 14px;">
+                    <div data-if="n.hasHref">
+                      <a href="about-us.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-accent); text-decoration: none;">All About →</a>
+                    </div>
+                    
+                      <a href="company-profile.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Company Profile</a>
+                      
+                    
+                      <a href="core-technologies.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Core Technologies</a>
+                      
+                    
+                      <a href="careers.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Careers</a>
+                      
+                    
+                      <a href="partners.html" target="_self" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">Partners</a>
+                      
+                    
+                      <a href="https://3sae.com/news-and-blogs/" target="_blank" style="display: flex; align-items: center; min-height: 44px; padding-left: 14px; font-family: var(--font-mono); font-size: 12px; color: var(--text-strong); text-decoration: none;">News and Blogs</a>
+                      
+                    
+                  </div>
+                </details>
+              </div>
+              <div data-if="n.noKids" hidden>
+                <a href="about-us.html" target="_self" style="display: flex; align-items: center; min-height: 52px; font-family: var(--font-mono); font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text-strong); text-decoration: none;">About</a>
+              </div>
+            </div>
+          
+        </nav>
+        <div style="margin-top: 20px; display: flex; flex-direction: column; gap: 10px;">
+          <a href="contact-us.html" class="s3-btn s3-btn--primary" style="height: 52px; padding: 0 20px; justify-content: center; font-size: 11px; letter-spacing: .16em; text-decoration: none;">Contact Us</a>
+          <a href="request-a-quote.html" class="s3-btn s3-btn--outline" style="height: 52px; padding: 0 20px; justify-content: center; font-size: 11px; letter-spacing: .16em; text-decoration: none;">Request A Quote</a>
+        </div>
+      </div>
+    </details>
+  </div>
+</header>
+
+
+  <section data-screen-label="Hero" style="padding:0 40px;border-bottom:1px solid #dcdedf;">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:40px 60px;align-items:stretch;">
+      <div style="padding:72px 0 64px;display:flex;flex-direction:column;justify-content:center;">
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ec2625;">Fusion Splicing /// Glass Processing /// Micropositioning</div>
+        <h1 style="margin:26px 0 0;font-size:clamp(44px,6vw,76px);line-height:0.96;letter-spacing:-0.045em;font-weight:700;text-wrap:balance;">The inventors of Ring of Fire® plasma splicing.</h1>
+        <p style="margin:28px 0 0;max-width:540px;font-family:'IBM Plex Mono',monospace;font-size:15px;line-height:1.75;color:#3c4041;text-wrap:pretty;">3SAE builds the specialty fusion splicers, glass processing equipment, and multi-axis alignment platforms for fiber that standard tools can't handle. Hollow-core, multi-core, large-diameter, high-power. Built in the U.S. for 25 years.</p>
+        <div style="margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;">
+          <a class="ih2" href="#quote" style="display:inline-flex;align-items:center;gap:8px;background:#ec2625;color:#fff;padding:14px 20px;transition:background 220ms;">Request a Quote →</a>
+          <a class="ih3" href="#products" style="display:inline-flex;align-items:center;gap:8px;border:1px solid #111111;padding:14px 20px;transition:background 220ms,color 220ms;">Explore Products ↓</a>
+        </div>
+        <p style="margin:18px 0 0;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#55595a;">Speak to an engineer. Not a sales funnel.</p>
+      </div>
+      <div style="position:relative;min-height:520px;margin:0 -40px 0 0;">
+        <img src="assets/c72174e0de31.jpg" alt="Ring of Fire® plasma between three electrodes" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#101417;">
+      </div>
+    </div>
+  </section>
+
+  <section id="products" data-screen-label="Product router" style="padding:110px 40px 0;">
+    <div style="max-width:1280px;margin:0 auto;">
+      <div style="border-bottom:1px solid #111111;padding-bottom:14px;">
+        <h2 style="margin:0;font-size:46px;line-height:1;letter-spacing:-0.035em;font-weight:700;">What are you building?</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;background:#dcdedf;border-bottom:1px solid #dcdedf;">
+        <div class="ih4" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">01 / Glass Processing</div>
+          <div style="margin:22px 0 0;height:260px;"><img src="assets/27556eef030c.jpg" alt="LDS 2.5 Precision Motion System" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+          <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Glass processing, built by the people who invented the plasma.</h3>
+          <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Equipment for shaping, tapering, and combining specialty fiber and glass components, from the company behind Ring of Fire® plasma.</p>
+          <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
+            <a class="ih5" href="glass-processing.html" style="display:inline-flex;background:#ec2625;color:#fff;padding:13px 18px;transition:background 220ms;">Browse Glass Processing</a>
+          </div>
+        </div>
+        <div class="ih6" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">02 / Fusion Splicing</div>
+          <div style="margin:22px 0 0;height:260px;"><img src="assets/cf2bb707611c.jpg" alt="FITEL S185 ROF fusion splicer" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+          <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Specialty splicing for the fibers that fail everywhere else.</h3>
+          <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">FITEL S185 specialty fusion splicers for PM, multi-core, and hollow-core fiber, in 2- and 3-electrode configurations.</p>
+          <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
+            <a class="ih7" href="specialty-fusion-splicers.html" style="display:inline-flex;background:#ec2625;color:#fff;padding:13px 18px;transition:background 220ms;">Browse Fusion Splicers</a>
+          </div>
+        </div>
+        <div class="ih8" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">03 / Micropositioning</div>
+          <div style="margin:22px 0 0;height:260px;"><img src="assets/a835c7fc046d.jpg" alt="OctaPod multi-axis positioner" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+          <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Multi-axis alignment in a compact, one-cable package.</h3>
+          <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">PentaPod and OctaPod platforms with the controller built in. No cabinet, no fans, no particle drift.</p>
+          <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
+            <a class="ih9" href="multi-axis-positioners.html" style="display:inline-flex;background:#ec2625;color:#fff;padding:13px 18px;transition:background 220ms;">Browse Micropositioning</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="Proof strip" style="padding:110px 40px 0;">
+    <div style="max-width:1280px;margin:0 auto;">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#55595a;padding-bottom:14px;border-bottom:1px solid #111111;">The numbers behind the claims</div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:#dcdedf;border-bottom:1px solid #dcdedf;">
+        
+          <div style="background:#fcfcfc;padding:34px 24px 38px;">
+            <div data-countup="0.014" data-countfrom="0" data-decimals="3" data-suffix=" dB" style="font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1;white-space:nowrap;">0.014 dB</div>
+            <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.7;color:#3c4041;text-transform:uppercase;letter-spacing:0.08em;text-wrap:pretty;">Typical single-mode splice loss, FITEL S185ROF</div>
+          </div>
+        
+          <div style="background:#fcfcfc;padding:34px 24px 38px;">
+            <div data-countup="0.1" data-countfrom="0" data-decimals="1" data-suffix="°" style="font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1;white-space:nowrap;">0.1°</div>
+            <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.7;color:#3c4041;text-transform:uppercase;letter-spacing:0.08em;text-wrap:pretty;">Rotational accuracy, FITEL S185ROF</div>
+          </div>
+        
+          <div style="background:#fcfcfc;padding:34px 24px 38px;">
+            <div data-countup="20000" data-countfrom="0" data-decimals="0" data-suffix=" hr" style="font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1;white-space:nowrap;">20,000 hr</div>
+            <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.7;color:#3c4041;text-transform:uppercase;letter-spacing:0.08em;text-wrap:pretty;">MTBF, PentaPod</div>
+          </div>
+        
+          <div style="background:#fcfcfc;padding:34px 24px 38px;">
+            <div data-countup="20" data-countfrom="60" data-decimals="0" data-suffix=" min" style="font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1;white-space:nowrap;">20 min</div>
+            <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.7;color:#3c4041;text-transform:uppercase;letter-spacing:0.08em;text-wrap:pretty;">Actuator field replacement, PentaPod</div>
+          </div>
+        
+          <div style="background:#fcfcfc;padding:34px 24px 38px;">
+            <div data-countup="25" data-countfrom="0" data-decimals="0" data-suffix=" years" style="font-size:clamp(40px,4vw,52px);font-weight:700;letter-spacing:-0.04em;line-height:1;white-space:nowrap;">25 years</div>
+            <div style="margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.7;color:#3c4041;text-transform:uppercase;letter-spacing:0.08em;text-wrap:pretty;">Building glass processing equipment</div>
+          </div>
+        
+      </div>
+      <p style="margin:24px 0 0;max-width:720px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;text-wrap:pretty;">Validated by a University of Southampton PhD thesis sponsored by SPI Lasers. The optimal splice it found went into SPI's mass production cycle.</p>
+    </div>
+  </section>
+
+  <section id="ring-of-fire" data-screen-label="Ring of Fire" style="margin-top:110px;padding:100px 40px;background:#101417;color:#fcfcfc;">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,480px),1fr));gap:60px 80px;align-items:start;">
+      <div>
+        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ec2625;">Ring of Fire® Technology /// Patented</div>
+        <h2 style="margin:24px 0 0;font-size:clamp(42px,5vw,62px);line-height:0.96;letter-spacing:-0.04em;font-weight:700;text-wrap:balance;">Two electrodes heat a fiber from the side. Three wrap it.</h2>
+        <p style="margin:34px 0 0;max-width:520px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#c8ccce;text-wrap:pretty;">If two splices off the same recipe don't match, the cause is usually geometry, not operator skill. A 2-electrode arc crosses the fiber from one direction, and that asymmetry is built into the hardware. 3SAE's 3-electrode Ring of Fire® plasma source heats the fiber evenly all the way around.</p>
+        <p style="margin:18px 0 0;max-width:520px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#c8ccce;text-wrap:pretty;">A University of Southampton PhD thesis measured the result. The refractive-index profile of a Ring of Fire® splice comes out centrosymmetric. The 2-electrode profile doesn't.</p>
+      </div>
+      <div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:#2a2f33;border:1px solid #2a2f33;">
+          <div style="background:#101417;padding:26px 20px 22px;">
+            <div style="position:relative;width:150px;height:150px;margin:0 auto;">
+              <div style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:1px solid #9aa0a3;"></div>
+              <div style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:radial-gradient(circle at 18% 50%,rgba(236,38,37,0.9),rgba(236,38,37,0) 62%);"></div>
+              <div style="position:absolute;left:0;top:50%;width:38px;height:4px;margin-top:-2px;background:#c8ccce;"></div>
+              <div style="position:absolute;right:0;top:50%;width:38px;height:4px;margin-top:-2px;background:#c8ccce;"></div>
+              <div style="position:absolute;left:38px;right:38px;top:50%;height:1px;background:#ec2625;"></div>
+            </div>
+            <div style="margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9aa0a3;line-height:1.7;">2-electrode<br>Arc crosses one axis</div>
+          </div>
+          <div style="background:#101417;padding:26px 20px 22px;">
+            <div style="position:relative;width:150px;height:150px;margin:0 auto;">
+              <div style="position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:1px solid #9aa0a3;"></div>
+              <div style="position:absolute;left:50%;top:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;border:2px solid #ec2625;box-shadow:0 0 18px rgba(236,38,37,0.55);"></div>
+              <div style="position:absolute;left:50%;top:50%;width:4px;height:38px;margin:-75px 0 0 -2px;background:#c8ccce;transform-origin:2px 75px;"></div>
+              <div style="position:absolute;left:50%;top:50%;width:4px;height:38px;margin:-75px 0 0 -2px;background:#c8ccce;transform-origin:2px 75px;transform:rotate(120deg);"></div>
+              <div style="position:absolute;left:50%;top:50%;width:4px;height:38px;margin:-75px 0 0 -2px;background:#c8ccce;transform-origin:2px 75px;transform:rotate(240deg);"></div>
+            </div>
+            <div style="margin-top:20px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#fcfcfc;line-height:1.7;">3-electrode Ring of Fire®<br><span style="color:#ec2625;">Even heat, 360°</span></div>
+          </div>
+          <div style="background:#2a2f33;padding:28px 20px 30px;">
+            <div style="font-size:clamp(34px,3.6vw,46px);font-weight:700;letter-spacing:-0.04em;line-height:1;">0.014 dB</div>
+            <div style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#c8ccce;line-height:1.7;">Typical single-mode loss</div>
+          </div>
+          <div style="background:#2a2f33;padding:28px 20px 30px;">
+            <div style="font-size:clamp(34px,3.6vw,46px);font-weight:700;letter-spacing:-0.04em;line-height:1;">0.1°</div>
+            <div style="margin-top:12px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#c8ccce;line-height:1.7;">Rotational accuracy</div>
+          </div>
+        </div>
+        <a class="ih10" href="https://3sae.com/contact/" target="_blank" rel="noopener" style="margin-top:30px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:14px 22px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;transition:background 220ms,color 220ms;">Download the 5 page technical brief ↓</a>
+        <p style="margin:16px 0 0;font-family:'IBM Plex Mono',monospace;font-size:11px;line-height:1.8;color:#9aa0a3;">Based on a University of Southampton PhD thesis. Ring of Fire® is a registered trademark of 3SAE Technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="industries" data-screen-label="Industries" style="padding:110px 40px 0;">
+    <div style="max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:40px 60px;align-items:flex-start;">
+      <h2 style="margin:0;flex:1 1 280px;font-size:52px;line-height:0.94;letter-spacing:-0.04em;font-weight:700;max-width:340px;">Industries we build for.</h2>
+      <div style="flex:3 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:#dcdedf;border:1px solid #dcdedf;">
+        
+          <a class="ih11" href="https://3sae.com/markets/aerospace-military-defense/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">01</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Aerospace &amp; Defense</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Splicing and alignment for fiber that has to work every time.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Aerospace &amp; Defense →</div>
+          </a>
+        
+          <a class="ih11" href="https://3sae.com/markets/medical/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">02</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Medical</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Polyimide-coated and specialty fiber for medical device manufacturing.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Medical →</div>
+          </a>
+        
+          <a class="ih11" href="https://3sae.com/markets/telecom/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">03</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Telecom</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Fusion splicing and fiber prep for telecom and datacom manufacturing.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Telecom →</div>
+          </a>
+        
+          <a class="ih11" href="https://3sae.com/markets/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">04</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Photonics</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Alignment and splicing for integrated photonics and high-power fiber lasers.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Photonics →</div>
+          </a>
+        
+          <a class="ih11" href="https://3sae.com/markets/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">05</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Quantum</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">High-power lasers and specialty fiber sit at the heart of qubit control.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Quantum →</div>
+          </a>
+        
+          <a class="ih11" href="https://3sae.com/markets/" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">06</div>
+            <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">AI &amp; Hyperscale</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Optical interconnects and co-packaged optics put alignment on the critical path.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">AI &amp; Hyperscale →</div>
+          </a>
+        
+      </div>
+    </div>
+  </section>
+
+  <section data-screen-label="See it work" style="padding:110px 40px 0;">
+    <div style="max-width:1280px;margin:0 auto;">
+      <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 30px;border-bottom:1px solid #111111;padding-bottom:14px;">
+        <h2 style="margin:0;font-size:46px;line-height:1;letter-spacing:-0.035em;font-weight:700;">See it work.</h2>
+        <p style="margin:0;max-width:460px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Short animations of the hardware, so you can check the mechanics before you request a quote.</p>
+      </div>
+      <div style="margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:40px 24px;">
+        <div>
+          <a href="https://www.youtube.com/watch?v=VjLNQw2ksIs" style="position:relative;display:block;aspect-ratio:16/9;background:#101417 url(&quot;assets/59ecd07b6059.jpg&quot;) center/cover;">
+            <span class="ih12" style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;transition:background 200ms;">▶ Play</span>
+          </a>
+          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">PentaPod</div>
+          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">How the PentaPod is built</div>
+          <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Six degrees of freedom, controller built in, field-serviceable actuators.</p>
+        </div>
+        <div>
+          <a href="https://www.youtube.com/@3saetechnologies" style="position:relative;display:block;aspect-ratio:16/9;background:#101417;">
+            <div role="img" aria-label="OctaPod + dither module video still (16:9)" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">OctaPod + dither module video still (16:9)</div>
+            <span style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;">▶ Play</span>
+          </a>
+          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">OctaPod</div>
+          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">PentaPod plus the dither module</div>
+          <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The dither module sweeps in a swirl to find peak coupling across four fibers.</p>
+        </div>
+        <div>
+          <a href="https://www.youtube.com/@3saetechnologies" style="position:relative;display:block;aspect-ratio:16/9;background:#101417;">
+            <div role="img" aria-label="Splicing process video still (16:9)" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Splicing process video still (16:9)</div>
+            <span style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;">▶ Play</span>
+          </a>
+          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Splicing process</div>
+          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">Strip, clean, cleave, splice</div>
+          <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The four steps of a specialty fusion splice, nose to tail.</p>
+        </div>
+      </div>
+      <a class="ih13" href="https://www.youtube.com/@3saetechnologies" style="margin-top:34px;display:inline-flex;align-items:center;gap:10px;border:1px solid #111111;padding:13px 22px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;transition:background 220ms,color 220ms;">Watch more on YouTube →</a>
+    </div>
+  </section>
+
+  <section id="resources" data-screen-label="Resources" style="padding:110px 40px 0;">
+    <div style="max-width:1280px;margin:0 auto;">
+      <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 30px;border-bottom:1px solid #111111;padding-bottom:14px;">
+        <h2 style="margin:0;font-size:46px;line-height:1;letter-spacing:-0.035em;font-weight:700;">Technical resources.</h2>
+        <p style="margin:0;max-width:460px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The documents engineers ask for before they ask for a quote.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1px;background:#dcdedf;border-bottom:1px solid #dcdedf;">
+        
+          <a class="ih14" href="#ring-of-fire" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">5 pages</div>
+            <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Technical brief</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">What the Southampton thesis found about 3-electrode versus 2-electrode splicing.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Download the brief →</div>
+          </a>
+        
+          <a class="ih14" href="https://3sae.com/news-blogs/" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Application note</div>
+            <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Application note</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Micropositioning application note, now live.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the note →</div>
+          </a>
+        
+          <a class="ih14" href="https://3sae.com/products/" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Datasheets</div>
+            <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Datasheets</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Specs for PentaPod, OctaPod, and the FITEL S185 line.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Browse datasheets →</div>
+          </a>
+        
+          <a class="ih14" href="https://3sae.com/news-blogs/" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Guide</div>
+            <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">What is fusion splicing?</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Strip, clean, cleave, splice, and the fiber types that change each step.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the guide →</div>
+          </a>
+        
+          <a class="ih14" href="https://3sae.com/news-blogs/" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Guide</div>
+            <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Fiber optic prep challenges</div>
+            <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Five fiber preparation problems and how to solve them.</p>
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the guide →</div>
+          </a>
+        
+      </div>
+      <a href="https://3sae.com/news-blogs/" target="_blank" rel="noopener" style="margin-top:26px;display:inline-block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;border-bottom:1px solid #ec2625;padding-bottom:2px;">All resources →</a>
+    </div>
+  </section>
+
+  <section id="quote" data-screen-label="Quote band" style="margin-top:110px;padding:90px 40px 110px;border-top:1px solid #dcdedf;background:#f6f6f6;">
+    <div style="max-width:1280px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:50px 80px;align-items:start;">
+      <div style="position:sticky;top:100px;">
+        <h2 style="margin:0;font-size:clamp(52px,6.5vw,86px);line-height:0.92;letter-spacing:-0.045em;font-weight:700;text-wrap:balance;">Tell us what you're building.</h2>
+        <p style="margin:30px 0 0;max-width:500px;font-family:'IBM Plex Mono',monospace;font-size:15px;line-height:1.75;color:#3c4041;text-wrap:pretty;">Tell us the fiber, the application, and the volume. An engineer will come back with a quote, or a straight answer on whether we're the right fit.</p>
+        <div style="margin-top:40px;border-top:1px solid #111111;padding-top:18px;max-width:500px;">
+          <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Prefer a person? Call or email us. We're the people who build the equipment.</p>
+          <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 28px;font-size:20px;font-weight:700;letter-spacing:-0.02em;">
+            <a href="tel:6157788812">615-778-8812</a>
+            <a href="mailto:info@3sae.com">info@3sae.com</a>
+          </div>
+        </div>
+      </div>
+      <div style="background:#ffffff;border:1px solid #dcdedf;border-top:2px solid #ec2625;padding:34px 30px;">
+        <div data-if="sent" hidden>
+          <div style="padding:20px 0;">
+            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#ec2625;">Received</div>
+            <div style="margin-top:14px;font-size:30px;font-weight:700;letter-spacing:-0.03em;line-height:1.1;">Thanks. An engineer will be in touch.</div>
+            <button data-action="fn:reset" style="margin-top:24px;background:none;border:0;padding:0 0 2px;border-bottom:1px solid #ec2625;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;color:#111111;">Send another →</button>
+          </div>
+        </div>
+        <div data-if="notSent">
+          <form onSubmit="fn:submit" style="display:grid;gap:22px;font-family:'IBM Plex Mono',monospace;font-size:13px;">
+            <label style="display:grid;gap:8px;"><span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#55595a;">Name</span><input required="required" name="name" style="border:0;border-bottom:1px solid #c8ccce;padding:8px 0;background:transparent;"></label>
+            <label style="display:grid;gap:8px;"><span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#55595a;">Work email</span><input required="required" type="email" name="email" style="border:0;border-bottom:1px solid #c8ccce;padding:8px 0;background:transparent;"></label>
+            <label style="display:grid;gap:8px;"><span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#55595a;">Company</span><input name="company" style="border:0;border-bottom:1px solid #c8ccce;padding:8px 0;background:transparent;"></label>
+            <div style="display:grid;gap:12px;">
+              <span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#55595a;">Products you're interested in</span>
+              <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px 16px;">
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>Glass Processing
+                  </button>
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>Fusion Splicers
+                  </button>
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>PentaPod
+                  </button>
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>OctaPod
+                  </button>
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>Fiber Prep
+                  </button>
+                
+                  <button type="button" data-action="fn:toggle" style="display:flex;align-items:center;gap:10px;background:none;border:0;padding:4px 0;cursor:pointer;font:inherit;color:#111111;text-align:left;">
+                    <span style="width:14px;height:14px;flex-shrink:0;border:1px solid #111111;display:flex;align-items:center;justify-content:center;font-size:9px;line-height:1;color:#ec2625;"></span>Other
+                  </button>
+                
+              </div>
+            </div>
+            <label style="display:grid;gap:8px;"><span style="font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#55595a;">Tell us more about the products you're interested in.</span><textarea name="more" rows="4" style="border:1px solid #c8ccce;padding:10px 12px;background:transparent;resize:vertical;line-height:1.7;"></textarea></label>
+            <button class="ih15" type="submit" style="justify-self:start;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;border:0;padding:15px 24px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;transition:background 220ms;">Request a Quote →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+
+<footer style="background: var(--surface-inverse); color: var(--text-on-inverse); font-family: var(--font-sans);">
+  <div style="max-width: 1360px; margin: 0 auto; padding: 88px 40px 64px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 48px 40px;">
+    <div class="rv" style="flex: 2 1 320px; min-width: 0; max-width: 400px;">
+      <img src="assets/12c4b1fa7b08.png" alt="3SAE Technologies" style="height: 48px; width: auto; display: block;">
+      <p style="margin: 28px 0 0; font-family: var(--font-mono); font-size: 13px; line-height: 1.9; color: var(--text-on-inverse-link);">3SAE Technologies Inc. develops fiber optic tools and technologies for optical fiber fusion splicing and related applications.</p>
+      <div style="margin-top: 28px; display: flex; gap: 10px;">
+        <a href="https://www.facebook.com/profile.php?id=100063565750600" target="_blank" rel="noopener" aria-label="3SAE on Facebook" class="s3-social" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none;"><svg width="18" height="18" viewBox="4.3 3.6 16 18" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.25-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21z"></path></svg></a>
+        <a href="https://twitter.com/3saetech" target="_blank" rel="noopener" aria-label="3SAE on X" class="s3-social" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"></path></svg></a>
+        <a href="https://www.youtube.com/@3SAETechnologies" target="_blank" rel="noopener" aria-label="3SAE on YouTube" class="s3-social" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none;"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path></svg></a>
+        <a href="https://www.linkedin.com/company/3sae" target="_blank" rel="noopener" aria-label="3SAE on LinkedIn" class="s3-social" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; color: var(--white); text-decoration: none;"><svg width="18" height="18" viewBox="2.5 2.3 19 19" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zM7.119 20.452H3.555V9h3.564v11.452z"></path></svg></a>
+      </div>
+      <div style="margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--rule-inverse);">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-on-inverse-muted); margin-bottom: 10px;">Contact info</div>
+        <a href="tel:6157788812" class="s3-foot-link" style="display: block; font-family: var(--font-mono); font-size: 13px; line-height: 1.9; text-decoration: none;">615-778-8812</a>
+        <a href="mailto:info@3sae.com" class="s3-foot-link" style="display: block; font-family: var(--font-mono); font-size: 13px; line-height: 1.9; text-decoration: none;">info@3sae.com</a>
+        <div style="font-family: var(--font-mono); font-size: 13px; line-height: 1.9; color: var(--text-on-inverse-link);">416 Mary Lindsay Polk Dr. Suite 511<br>Franklin, TN 37067</div>
+      </div>
+    </div>
+    
+      <div class="rv" style="flex: 1 1 160px; min-width: 0;">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-on-inverse); padding-bottom: 14px; border-bottom: 2px solid var(--red-500); width: fit-content;">About 3SAE</div>
+        <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+          
+            <a href="company-profile.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Company Profile</a>
+          
+            <a href="core-technologies.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Core Technology</a>
+          
+            <a href="distribution.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Distribution</a>
+          
+            <a href="careers.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Careers</a>
+          
+            <a href="partners.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Partners</a>
+          
+            <a href="https://3sae.com/news-and-blogs/" target="_blank" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">News &amp; Blogs</a>
+          
+            <a href="patents.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Patents</a>
+          
+        </div>
+      </div>
+    
+      <div class="rv" style="flex: 1 1 160px; min-width: 0;">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-on-inverse); padding-bottom: 14px; border-bottom: 2px solid var(--red-500); width: fit-content;">Products</div>
+        <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+          
+            <a href="specialty-fusion-splicers.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Fusion Splicers</a>
+          
+            <a href="glass-processing.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Glass Processing</a>
+          
+            <a href="fiber-preparation.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Fiber Preparation</a>
+          
+            <a href="test-equipment.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Test Equipment</a>
+          
+            <a href="recoaters.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Recoaters</a>
+          
+            <a href="proof-testers.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Proof Testers</a>
+          
+            <a href="interferometers.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Interferometers</a>
+          
+            <a href="accessories.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Accessories</a>
+          
+            <a href="splicing-kits.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Splicing Kits</a>
+          
+            <a href="refurbished-equipment.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Refurbished Equipment</a>
+          
+        </div>
+      </div>
+    
+      <div class="rv" style="flex: 1 1 160px; min-width: 0;">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-on-inverse); padding-bottom: 14px; border-bottom: 2px solid var(--red-500); width: fit-content;">Markets</div>
+        <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+          
+            <a href="markets_medical.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Medical</a>
+          
+            <a href="markets_aerospace-military-defense.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Aerospace, Military &amp; Defense</a>
+          
+            <a href="fiber-optic-lasers.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Fiber Optic Lasers</a>
+          
+            <a href="markets_manufacturing.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Manufacturing</a>
+          
+            <a href="markets_oil-gas.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Oil &amp; Gas</a>
+          
+            <a href="markets_telecom.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Telecom</a>
+          
+            <a href="markets_academia.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Academia</a>
+          
+            <a href="markets_sensors.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Sensors</a>
+          
+        </div>
+      </div>
+    
+      <div class="rv" style="flex: 1 1 160px; min-width: 0;">
+        <div style="font-family: var(--font-mono); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; color: var(--text-on-inverse); padding-bottom: 14px; border-bottom: 2px solid var(--red-500); width: fit-content;">Services &amp; Support</div>
+        <div style="margin-top: 18px; display: flex; flex-direction: column; gap: 10px;">
+          
+            <a href="training-courses.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Training Courses</a>
+          
+            <a href="splicing-services.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Splicing Services</a>
+          
+            <a href="engineering-services.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Engineering Services</a>
+          
+            <a href="tech-support.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Technical Support</a>
+          
+            <a href="equipment-repair.html" target="_self" class="s3-foot-link" style="font-family: var(--font-mono); font-size: 12px; line-height: 1.6; text-decoration: none;">Equipment Repair</a>
+          
+        </div>
+      </div>
+    
+  </div>
+  <div style="border-top: 1px solid var(--rule-inverse);">
+    <div style="max-width: 1360px; margin: 0 auto; padding: 22px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; font-family: var(--font-mono); font-size: 11px; letter-spacing: .06em; color: var(--text-on-inverse-muted);">
+      <span>© Copyright 2026 3SAE Technologies Inc. All Rights Reserved.</span>
+      <span style="display: flex; flex-wrap: wrap; gap: 20px;">
+        <a href="privacy-policy-2.html" class="s3-foot-link" style="text-decoration: none;">Privacy Policy</a>
+        <a href="terms-and-conditions.html" class="s3-foot-link" style="text-decoration: none;">Terms and Conditions</a>
+        <a href="careers.html" class="s3-foot-link" style="text-decoration: none;">Careers</a>
+        <a href="https://3sae.com/site-map/" target="_blank" rel="noopener" class="s3-foot-link" style="text-decoration: none;">Site Map</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+
+  <div data-if="stickyOn" hidden>
+    <div style="position:fixed;left:0;right:0;bottom:0;z-index:30;background:rgba(16,20,23,0.96);backdrop-filter:blur(8px);border-top:1px solid #2a2f33;padding:12px 40px;">
+      <div style="max-width:1280px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:20px;">
+        <span style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#fcfcfc;">Ready to spec a system?</span>
+        <a class="ih16" href="#quote" style="flex-shrink:0;background:#ec2625;color:#fff;padding:12px 20px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;transition:background 200ms,color 200ms;">Request a Quote →</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
