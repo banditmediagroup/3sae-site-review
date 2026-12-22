@@ -186,6 +186,11 @@ table{font-size:14px}
 @media (max-width: 640px){.pp div[style*="position:fixed"]{padding:8px 16px calc(8px + env(safe-area-inset-bottom)) !important}.pp div[style*="position:fixed"]>div{gap:12px !important}.pp div[style*="position:fixed"] span{font-size:15px !important;line-height:1.2}.gl-link{max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:break-word}div[style*="grid-template-columns: 120px minmax(0, 1fr)"]{grid-template-columns:84px minmax(0,1fr) !important;gap:12px !important}footer div[style*="padding: 22px 40px"]{padding:16px 0 !important}}
 @media (max-width: 374px){h1{font-size:clamp(28px,10.4vw,38px) !important;line-height:1.02 !important}h2{font-size:clamp(22px,8vw,29px) !important}.pp h1{font-size:44px !important}}
 @media (min-width: 901px) and (max-width: 1024px){.pp h2{font-size:clamp(30px,4.6vw,62px) !important}}
+/* scroll reveal for the imported page designs (Home, OctaPod, PentaPod, Fusion Splicers) */
+@media (prefers-reduced-motion: no-preference){@supports (animation-timeline: view()){
+.pp section>div>*:not([style*="position:fixed"]):not([style*="position: fixed"]){animation:s3-reveal cubic-bezier(.22,1,.36,1) both;animation-timeline:view();animation-range:entry 0% cover 22%}
+@keyframes s3-reveal{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+}}
 /* touch devices: never rely on hover to reveal content */
 @media (hover: none){.nv-drop{display:none !important}.mk-tile:hover .mk-media-inner{transform:none}}
 /* ==shared:end== */
@@ -948,7 +953,7 @@ table{font-size:14px}
               </div>
               <div style="margin-top: 22px; aspect-ratio: 4 / 3; position: relative;">
                 <div data-if="p.image">
-                  <div role="img" aria-label="FITEL S185LDF" style="position: absolute; inset: 0; background-image: url(assets/4118ca134cdc.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
+                  <div role="img" aria-label="FITEL S185LDF" style="position: absolute; inset: 0; background-image: url(assets/c27218232829.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
                 </div>
                 <div data-if="p.noImage" hidden>
                   <div role="img" aria-label="Drop FITEL S185LDF photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Drop FITEL S185LDF photo</div>
@@ -1012,7 +1017,7 @@ table{font-size:14px}
               </div>
               <div style="margin-top: 22px; aspect-ratio: 4 / 3; position: relative;">
                 <div data-if="p.image">
-                  <div role="img" aria-label="FITEL S185EDV" style="position: absolute; inset: 0; background-image: url(assets/6d203423817c.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
+                  <div role="img" aria-label="FITEL S185EDV" style="position: absolute; inset: 0; background-image: url(assets/45ec4aff43d4.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
                 </div>
                 <div data-if="p.noImage" hidden>
                   <div role="img" aria-label="Drop FITEL S185EDV photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Drop FITEL S185EDV photo</div>
@@ -1044,7 +1049,7 @@ table{font-size:14px}
               </div>
               <div style="margin-top: 22px; aspect-ratio: 4 / 3; position: relative;">
                 <div data-if="p.image">
-                  <div role="img" aria-label="FITEL S185HS" style="position: absolute; inset: 0; background-image: url(assets/e55cf7d49e9b.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
+                  <div role="img" aria-label="FITEL S185HS" style="position: absolute; inset: 0; background-image: url(assets/673442039669.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
                 </div>
                 <div data-if="p.noImage" hidden>
                   <div role="img" aria-label="Drop FITEL S185HS photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Drop FITEL S185HS photo</div>
@@ -1076,7 +1081,7 @@ table{font-size:14px}
               </div>
               <div style="margin-top: 22px; aspect-ratio: 4 / 3; position: relative;">
                 <div data-if="p.image">
-                  <div role="img" aria-label="FITEL S185PM" style="position: absolute; inset: 0; background-image: url(assets/e3f4939f0244.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
+                  <div role="img" aria-label="FITEL S185PM" style="position: absolute; inset: 0; background-image: url(assets/74d4bd05dc20.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
                 </div>
                 <div data-if="p.noImage" hidden>
                   <div role="img" aria-label="Drop FITEL S185PM photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Drop FITEL S185PM photo</div>
@@ -1108,7 +1113,7 @@ table{font-size:14px}
               </div>
               <div style="margin-top: 22px; aspect-ratio: 4 / 3; position: relative;">
                 <div data-if="p.image">
-                  <div role="img" aria-label="FITEL S179" style="position: absolute; inset: 0; background-image: url(assets/815253e93cc3.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
+                  <div role="img" aria-label="FITEL S179" style="position: absolute; inset: 0; background-image: url(assets/182afbd6209d.jpg); background-size: contain; background-position: center; background-repeat: no-repeat; mix-blend-mode: multiply;"></div>
                 </div>
                 <div data-if="p.noImage" hidden>
                   <div role="img" aria-label="Drop FITEL S179 photo" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Drop FITEL S179 photo</div>
@@ -1589,5 +1594,11 @@ table{font-size:14px}
 
 </div>
 
+
+<script>/*s3-reveal-fallback: browsers without scroll-driven animations*/
+(function(){try{if(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))return;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.opacity='';e.target.style.transform='';io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv,.rv-img,.pp section>div>*').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*0.95)return;el.style.transition='opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1)';el.style.opacity='0';el.style.transform='translateY(32px)';io.observe(el);});}catch(e){}})();
+</script>
 </body>
 </html>

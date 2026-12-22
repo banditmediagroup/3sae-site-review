@@ -8,6 +8,14 @@
 <link rel="stylesheet" href="assets/site.css">
 <style>
 html{scroll-behavior:smooth}
+/* related-products carousel: native horizontal scroll with snap, arrows on pointer devices */
+.car{display:flex;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:var(--rule-strong) transparent;border-right:1px solid var(--rule)}
+.car:focus-visible{outline:2px solid var(--red-500);outline-offset:4px}
+.car>.mk-tile{flex:0 0 clamp(250px,23.6%,330px);scroll-snap-align:start;box-sizing:border-box}
+.car-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:1px solid var(--rule-strong);color:var(--text-strong);font-family:var(--font-mono);font-size:16px;cursor:pointer;transition:background 200ms,color 200ms,border-color 200ms}
+.car-btn:hover,.car-btn:focus-visible{background:var(--red-500);border-color:var(--red-500);color:#fff}
+@media (max-width: 640px){.car>.mk-tile{flex-basis:78%}.car-btn{display:none}}
+@media (hover: none){.car-btn{display:none}}
 @media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--surface-page)}
 a{color:var(--text-strong)}a:hover{color:var(--text-accent)}
@@ -30,8 +38,14 @@ p,span,a,h1,h2,h3{overflow-wrap:anywhere}
 .fld{width:100%;height:48px;padding:0 14px;border:1px solid var(--grey-300);background:var(--surface-raised);font-family:var(--font-mono);font-size:13px;color:var(--text-strong);box-sizing:border-box;border-radius:0}
 .fld:focus{outline:2px solid var(--red-500);outline-offset:-1px}
 textarea.fld{height:140px;padding:12px 14px;resize:vertical}
-@media (min-width: 1000px){.pg-sticky{position:sticky;top:96px}}
-@media (min-width: 941px) and (max-width: 1320px){.pg-sticky{font-size:clamp(30px,3.1vw,40px) !important}}
+@media (min-width: 1000px){.pg-sticky{position:sticky;top:40px}}
+@media (min-width: 941px) and (max-width: 1320px){.pg-sticky h2{font-size:clamp(30px,3.1vw,40px) !important}}
+/* feature tiles: same hover language as product tiles */
+.s3-cell{position:relative;transition:background 420ms cubic-bezier(.22,1,.36,1)}
+.s3-cell::before{content:"";position:absolute;left:0;top:0;height:3px;width:100%;background:var(--red-500);transform:scaleX(0);transform-origin:left;transition:transform 520ms cubic-bezier(.22,1,.36,1)}
+.s3-cell:hover{background:var(--surface-raised)}
+.s3-cell:hover::before{transform:scaleX(1)}
+@media (hover: none){.s3-cell:hover::before{transform:scaleX(0)}}
 @media (max-width: 640px){
 section>div[style*="padding: 96px 40px"]{padding:64px 24px !important}
 .pg-wordmark{font-size:clamp(64px,20vw,152px) !important}
@@ -123,6 +137,11 @@ table{font-size:14px}
 @media (max-width: 640px){.pp div[style*="position:fixed"]{padding:8px 16px calc(8px + env(safe-area-inset-bottom)) !important}.pp div[style*="position:fixed"]>div{gap:12px !important}.pp div[style*="position:fixed"] span{font-size:15px !important;line-height:1.2}.gl-link{max-width:100%;min-width:0;overflow-wrap:anywhere;word-break:break-word}div[style*="grid-template-columns: 120px minmax(0, 1fr)"]{grid-template-columns:84px minmax(0,1fr) !important;gap:12px !important}footer div[style*="padding: 22px 40px"]{padding:16px 0 !important}}
 @media (max-width: 374px){h1{font-size:clamp(28px,10.4vw,38px) !important;line-height:1.02 !important}h2{font-size:clamp(22px,8vw,29px) !important}.pp h1{font-size:44px !important}}
 @media (min-width: 901px) and (max-width: 1024px){.pp h2{font-size:clamp(30px,4.6vw,62px) !important}}
+/* scroll reveal for the imported page designs (Home, OctaPod, PentaPod, Fusion Splicers) */
+@media (prefers-reduced-motion: no-preference){@supports (animation-timeline: view()){
+.pp section>div>*:not([style*="position:fixed"]):not([style*="position: fixed"]){animation:s3-reveal cubic-bezier(.22,1,.36,1) both;animation-timeline:view();animation-range:entry 0% cover 22%}
+@keyframes s3-reveal{from{opacity:0;transform:translateY(32px)}to{opacity:1;transform:none}}
+}}
 /* touch devices: never rely on hover to reveal content */
 @media (hover: none){.nv-drop{display:none !important}.mk-tile:hover .mk-media-inner{transform:none}}
 /* ==shared:end== */
@@ -646,7 +665,7 @@ table{font-size:14px}
 <div class="mk-media" style="aspect-ratio: 4 / 3; position: relative;"><div class="mk-media-inner" style="position: absolute; inset: 0;"><img src="assets/456044fdd57e.jpg" alt="3SAE OctaPod™ Photonic Alignment Microrobot" loading="lazy" style="width: 100%; height: 100%; object-fit: contain; mix-blend-mode: multiply; display: block;"></div></div><div class="mk-title" style="margin-top: 24px; font-family: var(--font-sans); font-weight: 700; font-size: 22px; line-height: 1.18; letter-spacing: -.02em; color: var(--text-strong);">3SAE OctaPod™ Photonic Alignment Microrobot</div><div style="margin-top: 10px; font-family: var(--font-mono); font-size: 12px; line-height: 1.75; color: var(--text-muted);">The 3SAE OctaPod™ is a task-oriented microrobot engineered to eliminate the alignment bottleneck in high-volume Silicon Photonics (SiPh) manufacturing.</div>
 <div style="flex: 1;"></div><div class="mk-cta" style="margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--rule-strong); font-family: var(--font-mono); font-size: 11px; letter-spacing: .2em; text-transform: uppercase; color: var(--text-strong);">View Details <span class="mk-arrow" aria-hidden="true">→</span></div></a>
 </div></div></div></section>
-<section style="border-bottom: 1px solid var(--rule);"><div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 96px 40px; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start;"><div style="flex: 1 1 300px; min-width: 0; max-width: 420px;"><h2 class="rv pg-sticky" style="margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: clamp(36px, 4.4vw, 56px); line-height: .98; letter-spacing: -.04em; color: var(--text-strong); text-wrap: balance;">Multi-Axis Automation <span style="color: var(--text-accent);">Platform</span></h2></div><div class="rv" style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; max-width: 800px;"><p style="margin: 0; font-family: var(--font-mono); font-size: 14px; line-height: 1.95; color: var(--text-body); text-wrap: pretty; overflow-wrap: anywhere;"><a href="index.html" class="lk">3SAE</a> offers an expanded family of solutions for demanding photonic process automation applications.</p>
+<section style="border-bottom: 1px solid var(--rule);"><div style="max-width: 1360px; margin: 0 auto; box-sizing: border-box; padding: 96px 40px; display: flex; flex-wrap: wrap; gap: 32px 72px; align-items: flex-start;"><div class="pg-side" style="flex: 1 1 300px; min-width: 0; max-width: 420px; align-self: stretch;"><div class="pg-sticky"><h2 class="rv" style="margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: clamp(36px, 4.4vw, 56px); line-height: .98; letter-spacing: -.04em; color: var(--text-strong); text-wrap: balance;">Multi-Axis Automation <span style="color: var(--text-accent);">Platform</span></h2><div class="rv" style="margin-top: 28px;"><a href="request-a-quote.html" class="s3-btn s3-btn--primary" style="height: 52px; padding: 0 24px; font-size: 11px; letter-spacing: .2em; text-decoration: none;">Request A Quote <span aria-hidden="true">→</span></a></div></div></div><div class="rv" style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px; max-width: 800px;"><p style="margin: 0; font-family: var(--font-mono); font-size: 14px; line-height: 1.95; color: var(--text-body); text-wrap: pretty; overflow-wrap: anywhere;"><a href="index.html" class="lk">3SAE</a> offers an expanded family of solutions for demanding photonic process automation applications.</p>
 <p style="margin: 0; font-family: var(--font-mono); font-size: 14px; line-height: 1.95; color: var(--text-body); text-wrap: pretty; overflow-wrap: anywhere;">The foundation is 3SAE’s<a href="3sae-pentapod-multi-axis-positioner.html" class="lk">PentaPod®</a>, a groundbreaking patented Parallel-Kinematic Multi-Axis Micro Positioning Stage that seamlessly merges the benefits of both a Parallel Kinematic stage (Hexapod) and a Serial stage providing impressive travels plus 6 Degrees of Freedom (DOF). PentaPod® offers extremely high X and Z positional stiffness with minimal crosstalk in all axes. The heart of the world’s premier fusion splicers since 2019, PentaPod® has amassed an enviable record for robustness and reliability in 24/7 utilization, with 20,000 hour MTBF, a MTTR of 20 minutes, and motion technology that never needs tuning.</p>
 <p style="margin: 0; font-family: var(--font-mono); font-size: 14px; line-height: 1.95; color: var(--text-body); text-wrap: pretty; overflow-wrap: anywhere;">The PentaPod® is a Singularity free design. This means there are no unachievable positions within the entire available stroke, and the stage cannot be bound due to kinematic constraints.</p>
 <p style="margin: 0; font-family: var(--font-mono); font-size: 14px; line-height: 1.95; color: var(--text-body); text-wrap: pretty; overflow-wrap: anywhere;">All of the control electronics are embedded into the stage platform. This eliminates all the usual long, expensive cables and large controller box that would have to be routed and mounted somewhere. There are also no moving/sweeping motion cables to add cost, subtract reliability and scrub particles into the work platform. For both PentaPod® and OctaPod, the result is a compact footprint, easy integration, lower cost of ownership and faster time-to-market. Fanless design means no vibration and no particles blown around your cleanroom, key to these units’ ISO 5 suitability.</p>
@@ -784,5 +803,11 @@ table{font-size:14px}
 
 </div>
 
+
+<script>/*s3-reveal-fallback: browsers without scroll-driven animations*/
+(function(){try{if(window.CSS&&CSS.supports&&CSS.supports('animation-timeline: view()'))return;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.style.opacity='';e.target.style.transform='';io.unobserve(e.target);}});},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv,.rv-img,.pp section>div>*').forEach(function(el){if(el.getBoundingClientRect().top<innerHeight*0.95)return;el.style.transition='opacity .7s cubic-bezier(.22,1,.36,1), transform .7s cubic-bezier(.22,1,.36,1)';el.style.opacity='0';el.style.transform='translateY(32px)';io.observe(el);});}catch(e){}})();
+</script>
 </body>
 </html>
