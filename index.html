@@ -297,6 +297,7 @@ table{font-size:14px}
 @media (max-width: 1000px){.hx-lab>span:last-child{display:none}}
 .pp div.hx-split.hx-split.hx-split.hx-split.hx-split.hx-split{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr) !important}
 @media (max-width: 900px){.pp div.hx-split.hx-split.hx-split.hx-split.hx-split.hx-split{grid-template-columns:minmax(0,1fr) !important;gap:0 !important;padding-top:40px !important}.hx-left{display:contents}.hx-o1{order:1}.hx-o2{order:2}.hx-o3{order:3;margin:18px 0 6px}.hx-o4{order:4;margin-top:8px !important}.hx-o3 img{height:clamp(220px,56vw,400px) !important}.pp h2.hx-o2.hx-o2.hx-o2.hx-o2{font-size:clamp(72px,17vw,128px) !important}}
+@media (min-width: 900px){.rs-sub{white-space:nowrap}}
 
 </style>
 </head>
@@ -847,7 +848,7 @@ table{font-size:14px}
             </div>
         
         <div class="hx-stage" style="grid-area:1/1;min-width:0;position:relative;color:#111111;opacity:1;pointer-events:auto;transition:opacity 700ms cubic-bezier(.22,1,.36,1);display:flex;flex-direction:column;justify-content:flex-start;">
-          <div aria-hidden="true" class="hx-stack hx-ghost" style="position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr);place-items:end center;padding-bottom:10px;overflow:hidden;pointer-events:none;">
+          <div aria-hidden="true" class="hx-stack hx-ghost" style="position:absolute;top:0;bottom:0;left:0;right:52%;display:grid;grid-template-columns:minmax(0,1fr);place-items:end end;padding-bottom:10px;overflow:hidden;pointer-events:none;">
             
               <div style="grid-area:1/1;font-size:min(320px,calc((100vw - 80px)*.24));line-height:.8;font-weight:700;letter-spacing:-0.06em;color:#eeeeee;white-space:nowrap;user-select:none;opacity:1;transform:none;transition:opacity 900ms cubic-bezier(.22,1,.36,1),transform 1400ms cubic-bezier(.22,1,.36,1);">OctaPod</div>
             
@@ -892,11 +893,11 @@ table{font-size:14px}
             </div>
             <div class="hx-stack hx-o3" style="min-width:0;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;">
               
-                <img src="assets/octapod-connector-side-no-bg.webp" alt="OctaPod multi-axis positioner, connector side" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;background:#fcfcfc;opacity:1;transform:none;transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
-              
-                <img src="assets/s185rof-no-bg.png" alt="FITEL S185 ROF fusion splicer" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;background:#fcfcfc;opacity:0;transform:translateX(12%) scale(.9);transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
-              
-                <img src="assets/lds-2-5-no-bg.png" alt="LDS 2.5 large diameter splicing system" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;background:#fcfcfc;opacity:0;transform:translateX(12%) scale(.9);transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
+                <img src="assets/octapod-connector-side-no-bg.webp" alt="OctaPod multi-axis positioner, connector side" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;mix-blend-mode:multiply;opacity:1;transform:none;transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
+
+                <img src="assets/s185rof-no-bg.png" alt="FITEL S185 ROF fusion splicer" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;mix-blend-mode:multiply;opacity:0;transform:translateX(12%) scale(.9);transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
+
+                <img src="assets/lds-2-5-no-bg.png" alt="LDS 2.5 large diameter splicing system" style="grid-area:1/1;height:clamp(250px,44vw,640px);width:auto;max-width:100%;object-fit:contain;display:block;mix-blend-mode:multiply;opacity:0;transform:translateX(12%) scale(.9);transition:opacity 700ms cubic-bezier(.22,1,.36,1),transform 1100ms cubic-bezier(.22,1,.36,1);">
               
             </div>
           </div>
@@ -907,27 +908,27 @@ table{font-size:14px}
         
           <button type="button" class="hx-tab" role="tab" aria-selected="true" aria-label="Micropositioning" data-action="fn:go">
             <span class="hx-bar"><i style="animation:hx-prog 6500ms linear both;"></i></span>
-            <span class="hx-lab" style="display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:1;transition:opacity 300ms;"><span>Micropositioning</span><span style="color:#8b9092;">01</span></span>
+            <span class="hx-lab" style="display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:1;transition:opacity 300ms;">Micropositioning</span>
           </button>
         
           <button type="button" class="hx-tab" role="tab" aria-selected="false" aria-label="Fusion Splicing" data-action="fn:go">
             <span class="hx-bar"><i style="animation:none;"></i></span>
-            <span class="hx-lab" style="display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;"><span>Fusion Splicing</span><span style="color:#8b9092;">02</span></span>
+            <span class="hx-lab" style="display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;">Fusion Splicing</span>
           </button>
         
           <button type="button" class="hx-tab" role="tab" aria-selected="false" aria-label="Glass Processing" data-action="fn:go">
             <span class="hx-bar"><i style="animation:none;"></i></span>
-            <span class="hx-lab" style="display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;"><span>Glass Processing</span><span style="color:#8b9092;">03</span></span>
+            <span class="hx-lab" style="display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;">Glass Processing</span>
           </button>
         
           <button type="button" class="hx-tab" role="tab" aria-selected="false" aria-label="Ring of Fire®" data-action="fn:go">
             <span class="hx-bar"><i style="animation:none;"></i></span>
-            <span class="hx-lab" style="display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;"><span>Ring of Fire®</span><span style="color:#8b9092;">04</span></span>
+            <span class="hx-lab" style="display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;">Ring of Fire®</span>
           </button>
         
           <button type="button" class="hx-tab" role="tab" aria-selected="false" aria-label="Photonics West" data-action="fn:go">
             <span class="hx-bar"><i style="animation:none;"></i></span>
-            <span class="hx-lab" style="display:flex;justify-content:space-between;gap:12px;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;"><span>Photonics West</span><span style="color:#8b9092;">05</span></span>
+            <span class="hx-lab" style="display:block;margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;opacity:.55;transition:opacity 300ms;">Photonics West</span>
           </button>
         
       </div>
@@ -941,27 +942,24 @@ table{font-size:14px}
         <h2 style="margin:0;font-size:46px;line-height:1;letter-spacing:-0.035em;font-weight:700;">What are you building?</h2>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1px;background:#dcdedf;border-bottom:1px solid #dcdedf;">
-        <div class="ih4" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">01 / Glass Processing</div>
-          <div style="margin:22px 0 0;height:260px;"><img src="assets/27556eef030c.jpg" alt="LDS 2.5 Precision Motion System" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+        <div class="ih4" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="height:260px;"><img src="assets/27556eef030c.jpg" alt="LDS 2.5 Precision Motion System" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
           <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Glass processing, built by the people who invented the plasma.</h3>
           <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Equipment for shaping, tapering, and combining specialty fiber and glass components, from the company behind Ring of Fire® plasma.</p>
           <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
             <a class="ih5" href="glass-processing.html" style="display:inline-flex;background:#ec2625;color:#fff;padding:13px 18px;transition:background 220ms;">Browse Glass Processing</a>
           </div>
         </div>
-        <div class="ih6" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">02 / Fusion Splicing</div>
-          <div style="margin:22px 0 0;height:260px;"><img src="assets/cf2bb707611c.jpg" alt="FITEL S185 ROF fusion splicer" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+        <div class="ih6" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="height:260px;"><img src="assets/cf2bb707611c.jpg" alt="FITEL S185 ROF fusion splicer" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
           <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Specialty splicing for the fibers that fail everywhere else.</h3>
           <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">FITEL S185 specialty fusion splicers for PM, multi-core, and hollow-core fiber, in 2- and 3-electrode configurations.</p>
           <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
             <a class="ih7" href="specialty-fusion-splicers.html" style="display:inline-flex;background:#ec2625;color:#fff;padding:13px 18px;transition:background 220ms;">Browse Fusion Splicers</a>
           </div>
         </div>
-        <div class="ih8" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
-          <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">03 / Micropositioning</div>
-          <div style="margin:22px 0 0;height:260px;"><img src="assets/a835c7fc046d.jpg" alt="OctaPod multi-axis positioner" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
+        <div class="ih8" style="background:#fcfcfc;padding:28px 26px 36px;display:grid;grid-row:span 4;grid-template-rows:subgrid;row-gap:0;align-content:start;transition:background 240ms;">
+          <div style="height:260px;"><img src="assets/a835c7fc046d.jpg" alt="OctaPod multi-axis positioner" style="display:block;width:100%;height:100%;object-fit:contain;mix-blend-mode:multiply;"></div>
           <h3 style="margin:26px 0 0;font-size:22px;line-height:1.2;letter-spacing:-0.02em;font-weight:700;text-wrap:pretty;">Multi-axis alignment in a compact, one-cable package.</h3>
           <p style="margin:14px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">PentaPod and OctaPod platforms with the controller built in. No cabinet, no fans, no particle drift.</p>
           <div style="margin-top:26px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;align-self:end;">
@@ -974,7 +972,6 @@ table{font-size:14px}
 
   <section data-screen-label="Proof strip" style="margin-top:110px;padding:90px 40px 96px;background:#0b0e10;color:#fcfcfc;">
     <div style="max-width:1280px;margin:0 auto;">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#c8ccce;padding-bottom:14px;border-bottom:1px solid #fcfcfc;">The numbers behind the claims</div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:1px;background:#2b3033;border-bottom:1px solid #2b3033;">
         
           <div style="background:#0b0e10;padding:34px 24px 38px;">
@@ -1013,42 +1010,36 @@ table{font-size:14px}
       <div style="flex:3 1 560px;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1px;background:#dcdedf;border:1px solid #dcdedf;">
         
           <a class="ih11" href="markets_aerospace-military-defense.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">01</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Aerospace &amp; Defense</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Splicing and alignment for fiber that has to work every time.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Aerospace &amp; Defense →</div>
           </a>
         
           <a class="ih11" href="markets_medical.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">02</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Medical</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Polyimide-coated and specialty fiber for medical device manufacturing.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Medical →</div>
           </a>
         
           <a class="ih11" href="markets_telecom.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">03</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Telecom</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Fusion splicing and fiber prep for telecom and datacom manufacturing.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Telecom →</div>
           </a>
         
           <a class="ih11" href="markets.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">04</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Photonics</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Alignment and splicing for integrated photonics and high-power fiber lasers.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Photonics →</div>
           </a>
         
           <a class="ih11" href="markets.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">05</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">Quantum</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">High-power lasers and specialty fiber sit at the heart of qubit control.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">Quantum →</div>
           </a>
         
           <a class="ih11" href="markets.html" style="background:#fcfcfc;padding:26px 24px 30px;display:flex;flex-direction:column;gap:12px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;color:#8b9092;">06</div>
             <div style="font-size:20px;font-weight:700;letter-spacing:-0.02em;color:#111111;">AI &amp; Hyperscale</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Optical interconnects and co-packaged optics put alignment on the critical path.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#ec2625;">AI &amp; Hyperscale →</div>
@@ -1069,8 +1060,7 @@ table{font-size:14px}
           <a href="https://www.youtube.com/watch?v=VjLNQw2ksIs" style="position:relative;display:block;aspect-ratio:16/9;background:#101417 url(&quot;assets/59ecd07b6059.jpg&quot;) center/cover;">
             <span class="ih12" style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;transition:background 200ms;">▶ Play</span>
           </a>
-          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">PentaPod</div>
-          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">How the PentaPod is built</div>
+          <div style="margin-top:18px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">How the PentaPod is built</div>
           <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">Six degrees of freedom, controller built in, field-serviceable actuators.</p>
         </div>
         <div>
@@ -1078,8 +1068,7 @@ table{font-size:14px}
             <div role="img" aria-label="OctaPod + dither module video still (16:9)" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">OctaPod + dither module video still (16:9)</div>
             <span style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;">▶ Play</span>
           </a>
-          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">OctaPod</div>
-          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">PentaPod plus the dither module</div>
+          <div style="margin-top:18px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">PentaPod plus the dither module</div>
           <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The dither module sweeps in a swirl to find peak coupling across four fibers.</p>
         </div>
         <div>
@@ -1087,8 +1076,7 @@ table{font-size:14px}
             <div role="img" aria-label="Splicing process video still (16:9)" style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:var(--grey-100);font-family:var(--font-mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint);text-align:center;padding:12px;">Splicing process video still (16:9)</div>
             <span style="position:absolute;left:16px;bottom:16px;display:inline-flex;align-items:center;gap:10px;background:#ec2625;color:#fff;padding:11px 16px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;">▶ Play</span>
           </a>
-          <div style="margin-top:18px;font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Splicing process</div>
-          <div style="margin-top:8px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">Strip, clean, cleave, splice</div>
+          <div style="margin-top:18px;font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;">Strip, clean, cleave, splice</div>
           <p style="margin:8px 0 0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The four steps of a specialty fusion splice, nose to tail.</p>
         </div>
       </div>
@@ -1100,40 +1088,35 @@ table{font-size:14px}
     <div style="max-width:1280px;margin:0 auto;">
       <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:12px 30px;border-bottom:1px solid #111111;padding-bottom:14px;">
         <h2 style="margin:0;font-size:46px;line-height:1;letter-spacing:-0.035em;font-weight:700;">Technical resources.</h2>
-        <p style="margin:0;max-width:460px;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The documents engineers ask for before they ask for a quote.</p>
+        <p class="rs-sub" style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:13px;line-height:1.8;color:#3c4041;">The documents engineers ask for before they ask for a quote.</p>
       </div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:1px;background:#dcdedf;border-bottom:1px solid #dcdedf;">
         
           <a class="ih14" href="core-technologies_ring-of-fire-technology.html" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">5 pages</div>
             <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Technical brief</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">What the Southampton thesis found about 3-electrode versus 2-electrode splicing.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Download the brief →</div>
           </a>
         
           <a class="ih14" href="#" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Application note</div>
             <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Application note</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Micropositioning application note, now live.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the note →</div>
           </a>
         
           <a class="ih14" href="#" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Datasheets</div>
             <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Datasheets</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Specs for PentaPod, OctaPod, and the FITEL S185 line.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Browse datasheets →</div>
           </a>
         
           <a class="ih14" href="#" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Guide</div>
             <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">What is fusion splicing?</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Strip, clean, cleave, splice, and the fiber types that change each step.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the guide →</div>
           </a>
         
           <a class="ih14" href="#" style="background:#fcfcfc;padding:28px 22px 30px;display:flex;flex-direction:column;gap:14px;transition:background 240ms;">
-            <div style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:0.2em;text-transform:uppercase;color:#ec2625;">Guide</div>
             <div style="font-size:19px;line-height:1.3;letter-spacing:-0.02em;font-weight:700;color:#111111;">Fiber optic prep challenges</div>
             <p style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;line-height:1.8;color:#3c4041;flex:1;text-wrap:pretty;">Five fiber preparation problems and how to solve them.</p>
             <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#111111;">Read the guide →</div>
